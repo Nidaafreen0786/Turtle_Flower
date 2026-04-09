@@ -1,0 +1,41 @@
+# 🐍 Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 📦 Virtual environment
+venv/
+.env/
+.venv/
+
+# 🧪 IDE / Editor files
+.vscode/
+.idea/
+*.swp
+
+# 🖥️ OS files
+.DS_Store
+Thumbs.db
+
+# 📊 Logs
+*.log
+
+# 📁 Build / Distribution
+build/
+dist/
+*.egg-info/
+
+# 🔐 Environment variables
+.env
+
+# 📸 Images / Output files (optional)
+*.png
+*.jpg
+*.jpeg
+
+# 📝 Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Mac/Linux temp files
+*.tmp
+*.temp
